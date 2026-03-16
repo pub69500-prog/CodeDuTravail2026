@@ -1,0 +1,19 @@
+{
+  "name": "travaillex-2026",
+  "version": "1.0.0",
+  "description": "Code du Travail 2026 — Assistant juridique IA avec Légifrance",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
